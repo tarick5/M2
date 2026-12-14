@@ -1,3 +1,131 @@
 <!doctype html>
-<html lang="pt-PT"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Exercício 05 | Formulário de inscrição</title><link rel="stylesheet" href="css/style.css"></head>
-<body><main class="pagina"><section class="informacao"><p class="etiqueta">COMUNIDADE DIGITAL</p><h1>Inscreve-te na próxima sessão.</h1><p>Uma sessão breve para explorar práticas de desenvolvimento web e trocar ideias com outros estudantes.</p><dl><div><dt>Data</dt><dd>18 de novembro</dd></div><div><dt>Hora</dt><dd>16:00 — 17:30</dd></div><div><dt>Formato</dt><dd>Online</dd></div></dl></section><section class="formulario"><h2>Reserva o teu lugar</h2><p>Preenche os dados para receberes o acesso.</p><form action="#" method="post"><div class="grelha"><p><label for="nome">Nome completo</label><input id="nome" name="nome" type="text" autocomplete="name" required></p><p><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required></p></div><p><label for="tema">Tema de maior interesse</label><select id="tema" name="tema" required><option value="">Seleciona uma opção</option><option>HTML e CSS</option><option>JavaScript e DOM</option><option>React</option></select></p><p><label for="mensagem">O que gostarias de aprender?</label><textarea id="mensagem" name="mensagem" rows="4" placeholder="Partilha uma ideia..."></textarea></p><label class="consentimento"><input type="checkbox" required> Aceito receber a confirmação da inscrição.</label><button type="submit">Confirmar inscrição</button></form></section></main></body></html>
+<html lang="pt-PT">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ex05 · Flexbox Playground</title>
+    <style>
+      :root {
+        font:
+          16px system-ui,
+          sans-serif;
+        color: #172033;
+        background: #f3f6fb;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+      }
+      header,
+      footer {
+        padding: 1.2rem max(1rem, calc((100% - 960px) / 2));
+        background: #17365d;
+        color: white;
+      }
+      main {
+        max-width: 960px;
+        margin: 2rem auto;
+        padding: 1rem;
+      }
+      button {
+        padding: 0.55rem 0.85rem;
+        border: 0;
+        border-radius: 6px;
+        background: #1769aa;
+        color: white;
+        cursor: pointer;
+      }
+      input,
+      select {
+        padding: 0.55rem;
+        border: 1px solid #aebbd0;
+        border-radius: 5px;
+      }
+      a {
+        color: #1769aa;
+      }
+      img {
+        max-width: 100%;
+      }
+    </style>
+    <style>
+      .demo {
+        display: flex;
+        gap: 1rem;
+        background: white;
+        padding: 1rem;
+        border: 1px dashed #8290a6;
+        min-height: 80px;
+      }
+      .demo span {
+        background: #dcecff;
+        padding: 1rem;
+        border-radius: 6px;
+      }
+      .row {
+        flex-direction: row;
+        justify-content: space-around;
+        align-items: center;
+      }
+      .column {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      .wrap {
+        max-width: 380px;
+        flex-wrap: wrap;
+      }
+      .wrap span {
+        flex: 0 0 120px;
+      }
+      .grow span {
+        flex: 1;
+      }
+      .grow .wide {
+        flex: 2;
+      }
+      .shrink {
+        max-width: 360px;
+      }
+      .shrink span {
+        flex: 1 1 250px;
+      }
+      .shrink .fixed {
+        flex-shrink: 0;
+      }
+      h2 {
+        font-size: 1.1rem;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <p>Módulo 2 · Exercício 05</p>
+      <h1>Flexbox Playground</h1>
+    </header>
+    <main>
+      <h2>Direção e alinhamento</h2>
+      <div class="demo row"><span>1</span><span>2</span><span>3</span></div>
+      <h2>Direção column</h2>
+      <div class="demo column">
+        <span>Topo</span><span>Meio</span><span>Base</span>
+      </div>
+      <h2>Wrap e gap</h2>
+      <div class="demo wrap">
+        <span>A</span><span>B</span><span>C</span><span>D</span><span>E</span>
+      </div>
+      <h2>Grow</h2>
+      <div class="demo grow">
+        <span>grow: 1</span><span class="wide">grow: 2</span
+        ><span>grow: 1</span>
+      </div>
+      <h2>Shrink</h2>
+      <div class="demo shrink">
+        <span>shrink: 1</span><span class="fixed">shrink: 0</span>
+      </div>
+    </main>
+    <footer>Programação Web · M2</footer>
+  </body>
+</html>

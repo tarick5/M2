@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="pt-PT">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ex09 · Responsive Challenge</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        font:
+          16px/1.6 system-ui,
+          sans-serif;
+        color: #172033;
+        background: #f3f6fb;
+      }
+      header,
+      footer {
+        padding: 1rem max(1rem, calc((100% - 960px) / 2));
+        background: #17365d;
+        color: white;
+      }
+      main {
+        max-width: 960px;
+        margin: 2rem auto;
+        padding: 1rem;
+      }
+      a {
+        color: #1769aa;
+      }
+      button {
+        padding: 0.6rem 0.9rem;
+        border: 0;
+        border-radius: 6px;
+        cursor: pointer;
+      }
+    </style>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        font: 1rem/1.6 system-ui;
+        color: #172033;
+        background: #f5f8fa;
+      }
+      nav {
+        display: flex;
+        justify-content: space-between;
+        gap: 0.8rem;
+        flex-wrap: wrap;
+        padding: 1rem;
+        background: white;
+      }
+      nav a:first-child {
+        font-weight: bold;
+      }
+      .hero {
+        padding: 3rem 1rem;
+        background: linear-gradient(130deg, #d9f0ee, #e5edfc);
+      }
+      .hero h2 {
+        font-size: clamp(2.4rem, 9vw, 5rem);
+        line-height: 1.05;
+        max-width: 700px;
+      }
+      .button {
+        display: inline-block;
+        background: #1769aa;
+        color: white;
+        padding: 0.8rem 1rem;
+        border-radius: 8px;
+      }
+      .features {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 1rem;
+        padding: 1rem;
+      }
+      .features article,
+      #plans {
+        padding: 1.2rem;
+        background: white;
+        border-radius: 12px;
+      }
+      #plans {
+        margin: 1rem;
+      }
+      @media (min-width: 768px) {
+        .hero {
+          padding: 5rem max(2rem, calc((100% - 960px) / 2));
+        }
+        .features {
+          grid-template-columns: repeat(3, 1fr);
+          max-width: 960px;
+          margin: auto;
+        }
+        #plans {
+          max-width: 960px;
+          margin: 2rem auto;
+        }
+      }
+      @media (min-width: 1024px) {
+        .hero {
+          padding-top: 7rem;
+          padding-bottom: 7rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <p>Módulo 2 · Exercício 09</p>
+      <h1>Responsive Challenge</h1>
+    </header>
+    <main>
+      <nav>
+        <a href="#top">Orla</a><a href="#features">Benefícios</a
+        ><a href="#plans">Planos</a>
+      </nav>
+      <section class="hero" id="top">
+        <p>FÉRIAS AO TEU RITMO</p>
+        <h2>Mais mar. Menos pressa.</h2>
+        <p>
+          Estadias tranquilas, perto da costa e pensadas para aproveitar cada
+          dia.
+        </p>
+        <a class="button" href="#plans">Encontrar estadia</a>
+      </section>
+      <section id="features" class="features">
+        <article>
+          <h3>Localização</h3>
+          <p>A poucos passos da praia.</p>
+        </article>
+        <article>
+          <h3>Conforto</h3>
+          <p>Espaços simples e acolhedores.</p>
+        </article>
+        <article>
+          <h3>Flexibilidade</h3>
+          <p>Planos para cada viagem.</p>
+        </article>
+      </section>
+      <section id="plans"><h2>Escolhe a tua próxima pausa</h2></section>
+    </main>
+    <footer>Programação Web · M2</footer>
+  </body>
+</html>

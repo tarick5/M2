@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="pt-PT">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ex06 · Navigation Bar</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        font:
+          16px/1.6 system-ui,
+          sans-serif;
+        color: #172033;
+        background: #f3f6fb;
+      }
+      header,
+      footer {
+        padding: 1rem max(1rem, calc((100% - 960px) / 2));
+        background: #17365d;
+        color: white;
+      }
+      main {
+        max-width: 960px;
+        margin: 2rem auto;
+        padding: 1rem;
+      }
+      a {
+        color: #1769aa;
+      }
+      button {
+        padding: 0.6rem 0.9rem;
+        border: 0;
+        border-radius: 6px;
+        cursor: pointer;
+      }
+    </style>
+    <style>
+      body {
+        margin: 0;
+      }
+      .bar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 1rem max(1rem, calc((100% - 960px) / 2));
+        background: #17365d;
+      }
+      .brand,
+      .links a {
+        color: white;
+        text-decoration: none;
+      }
+      .brand {
+        font-weight: bold;
+      }
+      .links {
+        display: flex;
+        gap: 1rem;
+      }
+      .cta {
+        background: #278557;
+        padding: 0.5rem;
+        border-radius: 5px;
+      }
+      #home {
+        max-width: 960px;
+        margin: 6rem auto;
+        padding: 1rem;
+      }
+      .toggle {
+        display: none;
+      }
+      @media (max-width: 620px) {
+        .toggle {
+          display: block;
+        }
+        .links {
+          display: none;
+          position: absolute;
+          top: 64px;
+          left: 0;
+          right: 0;
+          padding: 1rem;
+          background: #17365d;
+          flex-direction: column;
+        }
+        .links.open {
+          display: flex;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <p>Módulo 2 · Exercício 06</p>
+      <h1>Navigation Bar</h1>
+    </header>
+    <main>
+      <nav class="bar">
+        <a class="brand" href="#home">Norte Studio</a
+        ><button class="toggle" aria-expanded="false" aria-controls="links">
+          Menu
+        </button>
+        <div class="links" id="links">
+          <a href="#services">Serviços</a><a href="#projects">Projetos</a
+          ><a href="#about">Sobre</a
+          ><a class="cta" href="#contact">Contactar</a>
+        </div>
+      </nav>
+      <section id="home">
+        <h2>Ideias que ganham forma.</h2>
+        <p>
+          Barra responsiva com alinhamento Flexbox e menu para ecrãs pequenos.
+        </p>
+      </section>
+    </main>
+    <footer>Programação Web · M2</footer>
+    <script>
+      const b = document.querySelector(".toggle"),
+        n = document.querySelector(".links");
+      b.addEventListener("click", () => {
+        const open = b.getAttribute("aria-expanded") === "true";
+        b.setAttribute("aria-expanded", String(!open));
+        n.classList.toggle("open", !open);
+      });
+    </script>
+  </body>
+</html>

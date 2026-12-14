@@ -1,3 +1,115 @@
 <!doctype html>
-<html lang="pt-PT"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Exercício 04 | Planos de estudo</title><link rel="stylesheet" href="css/style.css"></head>
-<body><main class="pagina"><header><p class="etiqueta">ORGANIZA O TEU PERCURSO</p><h1>Planos de estudo</h1><p>Escolhe uma forma simples de manter o foco nos teus objetivos.</p></header><section class="planos" aria-label="Planos disponíveis"><article class="plano"><h2>Essencial</h2><p class="preco">0€ <span>/ mês</span></p><p class="resumo">Para começar a organizar as tuas metas.</p><ul><li>3 objetivos ativos</li><li>Resumo semanal</li><li>Listas pessoais</li></ul><a href="#escolhido">Começar</a></article><article id="escolhido" class="plano recomendado"><p class="selo">MAIS ESCOLHIDO</p><h2>Foco</h2><p class="preco">6€ <span>/ mês</span></p><p class="resumo">Para uma rotina mais consistente.</p><ul><li>Objetivos ilimitados</li><li>Calendário de progresso</li><li>Notas por objetivo</li></ul><a href="#escolhido">Escolher foco</a></article><article class="plano"><h2>Equipa</h2><p class="preco">12€ <span>/ mês</span></p><p class="resumo">Para aprender e planear em conjunto.</p><ul><li>Tudo do plano Foco</li><li>Grupos de estudo</li><li>Partilha de recursos</li></ul><a href="#escolhido">Criar equipa</a></article></section><p class="nota">Todos os planos podem ser alterados quando quiseres.</p></main></body></html>
+<html lang="pt-PT">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ex04 · Components</title>
+    <style>
+      :root {
+        font:
+          16px system-ui,
+          sans-serif;
+        color: #172033;
+        background: #f3f6fb;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+      }
+      header,
+      footer {
+        padding: 1.2rem max(1rem, calc((100% - 960px) / 2));
+        background: #17365d;
+        color: white;
+      }
+      main {
+        max-width: 960px;
+        margin: 2rem auto;
+        padding: 1rem;
+      }
+      button {
+        padding: 0.55rem 0.85rem;
+        border: 0;
+        border-radius: 6px;
+        background: #1769aa;
+        color: white;
+        cursor: pointer;
+      }
+      input,
+      select {
+        padding: 0.55rem;
+        border: 1px solid #aebbd0;
+        border-radius: 5px;
+      }
+      a {
+        color: #1769aa;
+      }
+      img {
+        max-width: 100%;
+      }
+    </style>
+    <style>
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 1rem;
+      }
+      .card {
+        background: white;
+        padding: 1.3rem;
+        border: 1px solid #dce3ee;
+        border-radius: 12px;
+      }
+      .badge {
+        background: #e6f3eb;
+        color: #17633b;
+        padding: 0.25rem 0.55rem;
+        border-radius: 99px;
+      }
+      .alert {
+        background: #e6f3eb;
+        border-left: 4px solid #278557;
+        padding: 1rem;
+        align-self: start;
+      }
+      form {
+        display: grid;
+        gap: 0.8rem;
+      }
+      button {
+        background: #17365d;
+      }
+      button:hover {
+        background: #1769aa;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <p>Módulo 2 · Exercício 04</p>
+      <h1>Components</h1>
+    </header>
+    <main>
+      <section class="grid">
+        <article class="card">
+          <span class="badge">Novo</span>
+          <h2>Cartão reutilizável</h2>
+          <p>Componentes consistentes melhoram a leitura.</p>
+          <button>Continuar</button>
+        </article>
+        <div class="alert" role="status">Tudo guardado com sucesso.</div>
+        <form class="card">
+          <label for="email">Email</label
+          ><input
+            id="email"
+            type="email"
+            placeholder="nome@exemplo.pt"
+          /><button>Subscrever</button>
+        </form>
+      </section>
+    </main>
+    <footer>Programação Web · M2</footer>
+  </body>
+</html>
