@@ -9,10 +9,24 @@ Data: **02/11/2026**
 
 ### ex01 — Seletores CSS
 
-Página informativa sobre os principais seletores CSS, construída a partir do exemplo fornecido. Inclui um formulário de contacto apenas demonstrativo.
+Página informativa sobre seletores universal, de elemento, classe, ID, atributo e pseudoclasses.
 
-Foram aplicados seletores universais, de elemento, de classe e de ID, bem como seletores de atributo e pseudoclasses para os estados de foco e passagem do rato. A folha de estilos está separada do HTML em `ex01/css/style.css`, para manter a estrutura e a apresentação organizadas.
+### ex02 — Cartão de perfil responsivo
+
+Cartão de perfil construído com Flexbox, variáveis CSS, sombras, transições e adaptação a ecrãs pequenos.
+
+### ex03 — Revista tecnológica
+
+Página editorial com CSS Grid, hierarquia tipográfica e grelha responsiva de notícias.
+
+### ex04 — Planos de estudo
+
+Comparação de planos com Flexbox, cartões destacados, pseudoelementos e estados de interação.
+
+### ex05 — Formulário de inscrição
+
+Formulário responsivo com estilos de foco, validação visual nativa e campos organizados em grelha CSS.
 
 ## Como visualizar
 
-Abra `ex01/index.html` num navegador web.
+Abra o ficheiro `index.html` dentro da pasta de cada exercício num navegador web.
